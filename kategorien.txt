@@ -1,0 +1,237 @@
+1 NOMEN
+
+1.1 Körper und Gesundheit
+1.1.1    Körperteile (Arm, Bein, Herz, Haut…)
+1.1.2    Organe (Lunge, Magen, Gehirn…)
+1.1.3    Krankheiten und Verletzungen (Fieber, Grippe, Wunde…)
+
+1.2 Natur
+1.2.1    Elemente (Feuer, Wasser, Erde, Luft…)
+1.2.2    Geographie (Berg, Fluss, See, Wüste…)
+1.2.3    Pflanzenwelt (Baum, Blume, Gras, Algen…)
+1.2.4    Tierwelt (Haustiere, Wildtiere, Meerestiere, Vögel, Insekten…)
+1.2.5    Himmelskörper (Sonne, Mond, Stern, Planet…)
+1.2.6    Wetter (Regen, Schnee, Wind, Sturm…)
+
+1.3 Zivilisation und Gesellschaft
+1.3.1    Familie und Beziehungen (Eltern, Freund, Nachbar…)
+1.3.2    Berufe (Arzt, Lehrer, Künstler…)
+1.3.3    Gemeinschaften (Dorf, Stadt, Nation…)
+1.3.4    Gebäude und Orte (Haus, Schule, Park, Museum…)
+1.3.5    Politik und Regierung (Gesetz, Präsident, Partei…)
+
+1.4 Technologie und Wissenschaft
+1.4.1    Maschinen (Auto, Computer, Telefon…)
+1.4.2    Werkzeuge (Hammer, Schraubenzieher, Bohrer…)
+1.4.3    Elektronik (Fernseher, Smartphone, Lautsprecher…)
+1.4.4    Wissenschaftliche Begriffe (Molekül, Atom, Gravitation…)
+1.4.5    Zahlen (Eins, Zwei, Drei, Zehn, Hundert,...)
+
+1.5 Verbrauchs- und Konsumgüter
+1.5.1    Lebensmittel (Obst, Gemüse, Fleisch, Brot…)
+1.5.2    Getränke (Wasser, Saft, Kaffee, Bier…)
+1.5.3    Kleidung (Hemd, Hose, Schuhe, Hut…)
+1.5.4    Haushaltsgegenstände (Teller, Bett, Lampe, Besen…)
+1.5.5    Unterhaltung (Buch, Spielzeug, Film, Gitarre…)
+
+1.6 Transport und Verkehr
+1.6.1    Verkehrsmittel (Auto, Fahrrad, Zug, Flugzeug…)
+1.6.2    Infrastruktur (Straße, Brücke, Hafen…)
+
+1.7 Zeit und Raum
+1.7.1    Zeitbegriffe (Tag, Woche, Monat, Jahr…)
+1.7.2    Raumbegriffe (Ort, Richtung, Entfernung…)
+
+1.8 Abstrakte Begriffe
+1.8.1    Gefühle (Liebe, Angst, Freude, Wut…)
+1.8.2    Ideen und Konzepte (Freiheit, Wahrheit, Gerechtigkeit…)
+1.8.3    Zustände (Ruhe, Chaos, Spannung…)
+
+1.9 Religion und Spiritualität
+1.9.1    Gottheiten (Gott, Buddha, Zeus…)
+1.9.2    Rituale (Gebet, Meditation, Opfer…)
+1.9.3    Heilige Schriften und Orte (Bibel, Koran, Tempel, Kirche…)
+1.9.4    Symbole (Kreuz, Stern, Kerze…)
+
+1.10 Kunst und Kultur
+1.10.1    Kunstformen (Malerei, Musik, Literatur…)
+1.10.2    Künstlerische Werkzeuge (Pinsel, Klavier, Kamera…)
+1.10.3    Werke (Gemälde, Film, Roman…)
+1.10.4    Konzepte (Ästhetik, Inspiration, Kreativität…)
+
+1.11 Wirtschaft und Finanzen
+1.11.1    Geld und Währungen (Euro, Yen, Dollar…)
+1.11.2    Institutionen (Bank, Börse, Unternehmen…)
+1.11.3    Begriffe (Investition, Handel, Sparen…)
+
+1.12 Bildung und Wissen
+1.12.1    Schulen und Universitäten (Grundschule, Gymnasium, Hochschule…)
+1.12.2    Lernmaterialien (Buch, Heft, Tafel…)
+1.12.3    Disziplinen (Mathematik, Geschichte, Physik…)
+
+1.13 Spiele und Freizeit
+1.13.1    Spiele (Schach, Karten, Brettspiel…)
+1.13.2    Sportarten (Fußball, Schwimmen, Tennis…)
+1.13.3    Freizeitaktivitäten (Lesen, Wandern, Reisen…)
+
+1.14 Essen und Trinken
+1.14.1    Speisen (Pizza, Suppe, Salat…)
+1.14.2    Getränke (Tee, Limonade, Wein…)
+1.14.3    Küchenwerkzeuge (Messer, Gabel, Herd…)
+
+1.15 Emotionen und Persönlichkeit
+1.15.1    Positive Emotionen (Glück, Hoffnung, Zufriedenheit…)
+1.15.2    Negative Emotionen (Angst, Trauer, Wut…)
+1.15.3    Charaktereigenschaften (Geduld, Ehrlichkeit, Neugier…)
+
+2 VERBEN
+
+2.1 Physische Aktivitäten
+2.1.1    Bewegung (laufen, springen, tanzen…)
+2.1.2    Arbeit (bauen, reparieren, kochen…)
+2.1.3    Haushalt (putzen, waschen, räumen…)
+
+2.2 Sinneswahrnehmung
+2.2.1    Sehen (sehen, beobachten, betrachten…)
+2.2.2    Hören (hören, lauschen, zuhören…)
+2.2.3    Fühlen (fühlen, streicheln, drücken…)
+2.2.4    Riechen (riechen, schnuppern…)
+2.2.5    Schmecken (schmecken, probieren, kosten…)
+
+2.3 Kommunikation
+2.3.1    Sprechen (reden, sagen, flüstern, schreien…)
+2.3.2    Schreiben (schreiben, tippen, notieren…)
+2.3.3    Zuhören und Antworten (antworten, fragen, erklären…)
+
+2.4 Emotionen und mentale Aktivitäten
+2.4.1    Gefühle ausdrücken (lieben, hassen, sich freuen…)
+2.4.2    Denken (denken, planen, analysieren, glauben…)
+2.4.3    Erinnern und Vergessen (erinnern, vergessen…)
+
+2.5 Handeln und Reagieren
+2.5.1    Entscheidungen (entscheiden, wählen, ablehnen…)
+2.5.2    Helfen und Unterstützen (helfen, retten, schützen…)
+2.5.3    Angreifen und Verteidigen (angreifen, kämpfen, verteidigen…)
+
+2.6 Natur und Umwelt
+2.6.1    Wetterverben (regnen, schneien, frieren…)
+2.6.2    Lebensprozesse (wachsen, sterben, gedeihen…)
+
+2.7 Soziale Interaktionen
+2.7.1    Zusammenarbeit (arbeiten, teilen, diskutieren…)
+2.7.2    Konflikte (streiten, kämpfen, verhandeln…)
+
+2.8 Naturprozesse
+2.8.1    Wachstum (blühen, sprießen, reifen…)
+2.8.2    Zerstörung (verrotten, zerfallen, erodieren…)
+2.8.3    Naturkräfte (wehen, fließen, erdbeben…)
+
+2.9 Wirtschaftliches Handeln
+2.9.1    Kaufen und Verkaufen (kaufen, verkaufen, handeln…)
+2.9.2    Produzieren (herstellen, bauen, ernten…)
+2.9.3    Konsumieren (nutzen, verbrauchen, essen…)
+
+2.10 Reisen und Transport
+2.10.1    Bewegung (fahren, fliegen, segeln…)
+2.10.2    Navigation (orientieren, suchen, finden…)
+2.10.3    Logistik (verladen, liefern, lagern…)
+
+2.11 Kreative Aktivitäten
+2.11.1    Malen und Zeichnen (zeichnen, malen, skizzieren…)
+2.11.2    Schreiben (dichten, komponieren, entwerfen…)
+2.11.3    Musizieren (spielen, singen, dirigieren…)
+
+2.12 Technologische Tätigkeiten
+2.12.1    Nutzung (bedienen, starten, stoppen…)
+2.12.2    Reparatur (reparieren, einstellen, installieren…)
+2.12.3    Entwicklung (programmieren, entwerfen, erfinden…)
+
+2.13 Gefühle ausdrücken
+2.13.1    Lachen und Weinen (lachen, weinen, lächeln…)
+2.13.2    Aggression (schreien, fluchen, drohen…)
+2.13.3    Empathie (trösten, beruhigen, loben…)
+
+2.14 Soziale Aktivitäten
+2.14.1    Gruppeninteraktion (versammeln, diskutieren, abstimmen…)
+2.14.2    Zwischenmenschlich (umarmen, küssen, streiten…)
+2.14.3    Führung (leiten, delegieren, motivieren…)
+
+2.15 Spiel und Sport
+2.15.1    Spielen (spielen, würfeln, jagen…)
+2.15.2    Sport treiben (rennen, springen, werfen…)
+
+3 ADJEKTIVE
+
+3.1 Eigenschaften von Dingen
+3.1.1    Farben (rot, blau, grün…)
+3.1.2    Formen (rund, eckig, flach…)
+3.1.3    Größen (groß, klein, lang…)
+3.1.4    Materialien (weich, hart, metallisch…)
+
+3.2 Qualitäten und Bewertungen
+3.2.1    Subjektive Bewertungen (gut, schlecht, schön, hässlich…)
+3.2.2    Objektive Bewertungen (nützlich, wichtig, teuer, billig…)
+
+3.3 Emotionale Zustände
+3.3.1    Positive Gefühle (glücklich, zufrieden, verliebt…)
+3.3.2    Negative Gefühle (traurig, wütend, enttäuscht…)
+
+3.4 Physische Zustände
+3.4.1    Temperatur (kalt, warm, heiß…)
+3.4.2    Texturen (rau, glatt, klebrig…)
+3.4.3    Gewicht (schwer, leicht…)
+
+3.5 Zeitliche Eigenschaften
+3.5.1    Häufigkeit (selten, häufig, regelmäßig…)
+3.5.2    Dauer (kurz, lang, vorübergehend…)
+
+3.6 Zustände und Prozesse
+3.6.1    Aktivität (aktiv, faul, produktiv…)
+3.6.2    Veränderungen (wachsend, schrumpfend, stabil…)
+
+3.7 Räumliche Eigenschaften
+3.7.1    Position (oben, unten, mittig…)
+3.7.2    Entfernung (nah, fern, weit…)
+
+3.8 Charaktereigenschaften
+3.8.1    Positive (freundlich, mutig, ehrlich…)
+3.8.2    Negative (arrogant, faul, gemein…)
+
+3.9 Soziale Beschreibungen
+3.9.1    Gesellschaftlich (arm, reich, mächtig…)
+3.9.2    Beziehungen (freundlich, feindlich, neutral…)
+
+3.10 Geschmack und Geruch
+3.10.1    Geschmack (süß, salzig, bitter, sauer…)
+3.10.2    Geruch (duftend, stinkend, würzig…)
+
+3.11 Töne und Akustik
+3.11.1    Lautstärke (laut, leise, still…)
+3.11.2    Klangqualität (melodisch, rau, schrill…)
+
+3.12 Bewegung und Geschwindigkeit
+3.12.1    Bewegungsarten (fließend, ruckartig, schwebend…)
+3.12.2    Geschwindigkeit (schnell, langsam, rasant…)
+
+3.13 Moralische Bewertungen
+3.13.1    Ethik (gerecht, ungerecht, moralisch…)
+3.13.2    Tugenden und Laster (ehrlich, gierig, mutig…)
+
+3.14 Komplexität und Struktur
+3.14.1    Einfachheit (einfach, kompliziert, chaotisch…)
+3.14.2    Ordnung (geordnet, durcheinander, symmetrisch…)
+
+3.15 Zustand und Erscheinung
+3.15.1    Neuheit (neu, alt, modern…)
+3.15.2    Qualität (hochwertig, minderwertig, robust…)
+
+3.16 Beziehungen zur Zeit
+3.16.1    Vergangenheit (alt, historisch, uralt…)
+3.16.2    Zukunft (zukünftig, bald, vorhersehbar…)
+
+3.17 Vielfalt und Einzigartigkeit
+3.17.1    Vielfalt (vielfältig, unterschiedlich, bunt…)
+3.17.2    Einzigartigkeit (einzigartig, selten, individuell…)
+
+4 WEITERE
+4.1 Funktionsworte
