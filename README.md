@@ -1,13 +1,13 @@
 # Jōyō-Kanji
 
-Dieses Repository enthält alle 1945 Jōyō-Kanji (常用漢字) samt Übersetzungen und Kategorien, die man in Japan üblicherweise bis zum Abschluss der Mittelschule lernt. Die Daten liegen hier als JSON-Dateien vor. Zusätzlich finden sich die verwendeten Python-Skripte, um die Daten zu erstellen und zu kategorisieren.
+Dieses Repository enthält alle 2136 Jōyō-Kanji (常用漢字) samt Übersetzungen und Kategorien, die man in Japan üblicherweise bis zum Abschluss der Sekundarstufe lernt. Die Daten liegen hier als JSON-Dateien vor. Zusätzlich finden sich die verwendeten Python-Skripte, um die Daten zu erstellen und zu kategorisieren.
 
 ---
 
 ## Inhalt
 
 1. **`kanji.json`**  
-   Enthält die 1945 Jōyō-Kanji mit folgenden Informationen (je nach Struktur können die Felder variieren):  
+   Enthält die 2136 Jōyō-Kanji mit folgenden Informationen (je nach Struktur können die Felder variieren):  
    - Japanisches Kanji  
    - Deutsche Bedeutung(en)  
    - Kun-Lesung (Hiragana) und On-Lesung (Katakana)  
@@ -16,8 +16,8 @@ Dieses Repository enthält alle 1945 Jōyō-Kanji (常用漢字) samt Übersetzu
 2. **`kategorien.txt`)**  
    - Enthält die gewählten Kategorien, um alle Kanji zu kategorisieren.
 
-3. **Python-Skripte (`*.py`)**  
-   - Enthalten Funktionen, um die Kanji-Daten zu erstellen, zu bearbeiten oder zu kategorisieren.  
+3. **Ordner, Python-Skripte (`*.py`), XML-Dateien und weitere .JSON-Dateien**  
+   - Enthalten Listen und Funktionen, um die Kanji-Daten zu erstellen, zu bearbeiten oder zu kategorisieren.  
    - Können genutzt werden, um die JSON-Datei weiterzuverarbeiten (z. B. sortieren, filtern, konvertieren).
 
 ---
@@ -52,10 +52,10 @@ Dieses Repository enthält alle 1945 Jōyō-Kanji (常用漢字) samt Übersetzu
 ## Hintergrund
 
 - **Jōyō-Kanji**  
-  Die Jōyō-Kanji sind 1945 Kanji, die vom japanischen Bildungsministerium festgelegt wurden und den Kernwortschatz bilden, der in Schulen bis zur Mittelschule gelehrt wird. Wer diese Schriftzeichen beherrscht, kann in der Regel japanische Alltagstexte (Zeitungen, Bücher etc.) gut verstehen.
+  Die Jōyō-Kanji sind 2136 Kanji, die vom japanischen Bildungsministerium festgelegt wurden und den Kernwortschatz bilden, der in Schulen bis zum Abschluss der Sekundarstufe gelehrt wird. Wer diese Schriftzeichen beherrscht, kann in der Regel japanische Alltagstexte (Zeitungen, Bücher etc.) gut verstehen.
 
 - **Kategorisierung**  
-  Neben der traditionellen Einteilung nach Schuljahren (Klassen 1–6 Grundschule und 1–3 Mittelschule) wird hier eine feinere Kategorisierung angeboten, die thematisch oder anhand des Schwierigkeitsgrads erfolgen kann. Ziel ist es, das Lernen zu erleichtern, indem verwandte Kanji oder ähnliche Schwierigkeitsstufen gruppiert werden.
+  Neben der traditionellen Einteilung nach Schuljahren (Klassen 1–6 Grundschule und Sekundarstufe) wird hier eine feinere Kategorisierung angeboten, die thematisch oder anhand des Schwierigkeitsgrads erfolgen kann. Ziel ist es, das Lernen zu erleichtern, indem verwandte Kanji oder ähnliche Schwierigkeitsstufen gruppiert werden.
 
 ---
 
